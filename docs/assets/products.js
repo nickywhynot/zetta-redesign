@@ -3,6 +3,7 @@ const offer = document.querySelector(".offer");
 const title = document.querySelector("#product-name");
 const description = document.querySelector("#product-description");
 const primaryLink = document.querySelector("#product-link");
+const calculatorLink = document.querySelector("#calculator-link");
 const image = document.querySelector("#product-image");
 const related = document.querySelector("#related");
 const autoRelated = Array.from(related.children);
@@ -11,28 +12,32 @@ const products = {
   auto: {
     title: "ОСАГО онлайн",
     description: "Рассчитайте стоимость полиса для своего автомобиля.",
-    action: "Рассчитать ОСАГО",
+    action: "Подробнее об ОСАГО",
+    calculator: "/calculators/osago-online/",
     asset: "auto.webp",
     related: autoRelated,
   },
   home: {
     title: "Страхование квартиры",
     description: "Выберите защиту для квартиры и домашнего имущества.",
-    action: "Открыть расчёт",
+    action: "Подробнее о жилье",
+    calculator: "/calculators/apartment/",
     asset: "home.webp",
     related: [relatedLink("Страхование дачи", "/calculators/dacha-express/")],
   },
   mortgage: {
     title: "Ипотечное страхование",
     description: "Подберите полис для недвижимости или жизни заёмщика.",
-    action: "Открыть расчёт",
+    action: "Подробнее об ипотеке",
+    calculator: "/calculators/e-ipoteki/",
     asset: "mortgage.webp",
     related: [relatedLink("Виды ипотечного страхования", "/strahovanie-fizicheskih-lic/ipotechnoe-strahovanie/")],
   },
   health: {
     title: "Здоровье и жизнь",
     description: "Подберите защиту на случай травмы или несчастного случая.",
-    action: "Выбрать полис",
+    action: "Подробнее о здоровье",
+    calculator: "/calculators/ns/",
     asset: "health.webp",
     related: [
       relatedLink("Детям", "/calculators/shkolnik/"),
@@ -67,6 +72,7 @@ for (const link of productLinks) {
     description.textContent = product.description;
     primaryLink.textContent = product.action;
     primaryLink.href = link.href;
+    calculatorLink.href = new URL(product.calculator, "https://zettains.ru/");
     image.src = new URL("assets/" + product.asset, document.baseURI);
     offer.classList.toggle("is-secondary", key !== "auto");
     related.replaceChildren(...product.related);
