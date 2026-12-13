@@ -5,17 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Подберите страховку от несчастных случаев для себя, ребёнка или занятий спортом.">
   <title>Здоровье и жизнь · Зетта</title>
-  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/site-v2.css">
 </head>
 <body class="editorial">
   <a class="skip" href="#main">К содержанию</a>
   <header class="header editorial-header">
     <div class="wrap header-inner">
       <a class="brand" href="../" aria-label="Зетта Страхование, главная"><img src="../assets/zetta.png" width="137" height="47" alt="Zetta"></a>
-      <nav class="head-nav" aria-label="Основная навигация">
-        <a href="../">Страхование</a>
-        <a href="https://zettains.ru/strahovanie-yuridicheskih-lic/">Бизнесу</a>
-        <a href="#help">Помощь</a>
+      <nav class="head-nav" aria-label="Виды страхования">
+        <a href="../osago/">ОСАГО</a>
+        <a href="../mortgage/">Ипотека</a>
+        <a href="../home/">Жильё</a>
+        <a href="../health/" aria-current="page">Здоровье</a>
+        <a href="../travel/">Путешествия</a>
       </nav>
       <nav class="head-actions" aria-label="Сервисы"><a class="account" href="https://zettains.ru/lk/">Личный кабинет</a></nav>
     </div>
@@ -26,16 +28,19 @@
       <div class="wrap editorial-copy">
         <h1 id="product-heading">Здоровье<br>и жизнь</h1>
         <p>Подберите страховку от несчастных случаев для себя, ребёнка или занятий спортом.</p>
-        <a class="button" href="#options">Посмотреть программы</a>
+        <div class="editorial-actions">
+          <a class="button" href="#calculator">Посмотреть программы <span aria-hidden="true">↓</span></a>
+          <a class="editorial-help-link" href="#help">Помощь по полису</a>
+        </div>
       </div>
     </section>
-    <section id="options" class="wrap destination" aria-labelledby="options-title" tabindex="-1">
-      <div>
+    <section id="calculator" class="wrap destination" aria-labelledby="options-title" tabindex="-1">
+      <div id="options" class="destination-intro">
         <h2 id="options-title">Какая страховка нужна?</h2>
         <p>Выберите программу, чтобы посмотреть условия на сайте «Зетты».</p>
       </div>
       <div class="routes">
-        <a href="https://zettains.ru/calculators/ns/">От несчастных случаев <span aria-hidden="true">↗</span></a>
+        <a href="https://zettains.ru/strahovanie-fizicheskih-lic/strahovanie-zhizni-i-zdorovja.php">От несчастных случаев <span aria-hidden="true">↗</span></a>
         <a href="https://zettains.ru/calculators/shkolnik/">Для ребёнка <span aria-hidden="true">↗</span></a>
         <a href="https://zettains.ru/calculators/ns-sport/">Для занятий спортом <span aria-hidden="true">↗</span></a>
         <a href="https://zettains.ru/calculators/antiklesh/">От укуса клеща <span aria-hidden="true">↗</span></a>
@@ -50,13 +55,15 @@
       </div>
     </section>
   </main>
-  <nav class="wrap editorial-nav" aria-label="Виды страхования">
-    <a href="../osago/">ОСАГО</a>
-    <a href="../mortgage/">Ипотека</a>
-    <a href="../home/">Жильё</a>
-    <a href="../health/" aria-current="page">Здоровье</a>
-    <a href="../travel/">Путешествия</a>
-  </nav>
-  <footer class="footer"><div class="wrap footer-inner"><span>Независимый дизайн-концепт</span><a href="https://zettains.ru/">Официальный сайт «Зетта Страхование» ↗</a></div></footer>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Независимый дизайн-концепт</span>
+      <nav class="footer-links" aria-label="О компании">
+        <a href="https://zettains.ru/strahovanie-yuridicheskih-lic/">Бизнесу</a>
+        <a href="https://zettains.ru/company/">О компании</a>
+        <a href="https://zettains.ru/">Официальный сайт «Зетта Страхование» ↗</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

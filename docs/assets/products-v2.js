@@ -37,7 +37,8 @@ const products = {
     title: "Здоровье и жизнь",
     description: "Подберите защиту на случай травмы или несчастного случая.",
     action: "Подробнее о здоровье",
-    calculator: "/calculators/ns/",
+    calculator: "/strahovanie-fizicheskih-lic/strahovanie-zhizni-i-zdorovja.php",
+    calculatorLabel: "Условия на zettains.ru",
     asset: "health.webp",
     related: [
       relatedLink("Детям", "/calculators/shkolnik/"),
@@ -73,6 +74,7 @@ for (const link of productLinks) {
     primaryLink.textContent = product.action;
     primaryLink.href = link.href;
     calculatorLink.href = new URL(product.calculator, "https://zettains.ru/");
+    calculatorLink.textContent = product.calculatorLabel ?? "Рассчитать на zettains.ru";
     image.src = new URL("assets/" + product.asset, document.baseURI);
     offer.classList.toggle("is-secondary", key !== "auto");
     related.replaceChildren(...product.related);
